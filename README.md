@@ -54,25 +54,9 @@ Các driver uplift nổi bật: `cnt_month_from_last_appl`, `cnt_month_status1`,
 ```
 .
 ├── [DAZONE 2026] THỂ LỆ VÒNG 3_ BUSINESS CASE.pdf
-├── Note v3.docx                                   # Ghi chú làm bài
-├── [DAZONE 2026]_Ao Lai Ơ_VÒNG 3.1_ BUSINESS CASE/
-│   ├── ĐỀ THI CHÍNH THỨC VÒNG 3.1.pdf
-│   ├── [SLIDE] VÒNG 3 BUSINESS CASE.pdf
+├── [DAZONE 2026]_[Ao Lai Ơ]_VÒNG 3_ BUSINESS CASE/
 │   ├── [Submission] VÒNG 3 BUSINESS CASE.csv
-│   ├── [Code] VÒNG 3_ BUSINESS CASE/
-│   │   ├── [Data Preprocessing] ....ipynb          # EDA, kiểm định, tiền xử lý, FE
-│   │   ├── [EDA] ....ipynb                         # EDA trực quan, uplift theo phân khúc
-│   │   └── [Uplift Model] ....ipynb                # DR-X Hybrid + Optuna + SHAP
-│   └── [Additional Output] VÒNG 3 BUSINESS CASE/
-│       ├── data/      # X/T/y train-val-test, feature_config.json
-│       ├── eda/       # eda_artifacts.json
-│       ├── models/    # propensity, m0/m1, tau/tau0/tau1 (.pkl), encoder, scaler
-│       └── output/    # submission, model_results.json, Qini & SHAP plots
-├── [DAZONE 2026]_[Ao Lai Ơ]_VÒNG 3.2_ BUSINESS CASE/
-│   ├── ĐỀ THI CHÍNH THỨC VÒNG 3.2.pdf
-│   ├── [SLIDE] VÒNG 3.2 BUSINESS CASE.pdf
-│   ├── [Submission] VÒNG 3.2 BUSINESS CASE.csv
-│   └── [CODE] VÒNG 3.2_ BUSINESS CASE/
+│   └── [CODE] VÒNG 3_ BUSINESS CASE/
 │       ├── Data_Preprocessing.ipynb
 │       ├── Uplift_Models.ipynb
 │       ├── Treatment.ipynb                         # Thiết kế & backtest decision rules
